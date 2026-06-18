@@ -1,6 +1,6 @@
 # RL-управление параметрами Stable Diffusion XL
 
-Учебно-исследовательский проект по автоматическому выбору параметров `strength` и `guidance\_scale` для обработки товарных изображений в режиме `image-to-image`.
+Учебно-исследовательский проект по автоматическому выбору параметров `strength` и `guidance_scale` для обработки товарных изображений в режиме `image-to-image`.
 
 Базовая модель Stable Diffusion XL не дообучается. Управляющий модуль построен по схеме Actor-Critic и обучается алгоритмом PPO.
 
@@ -13,26 +13,26 @@
 5. Награда рассчитывается по яркости, контрасту, MSE, дисперсии фона, Edge IoU и штрафу параметров.
 6. Политика обновляется методом PPO.
 
-!\[Общая архитектура](docs/figures/system\_architecture.png)
+![Общая архитектура](docs/figures/system_architecture.png)
 
 ## Структура репозитория
 
 ```text
 .
 ├── notebooks/
-│   └── RL\_SDXL\_PPO.ipynb
+│   └── RL_SDXL_PPO.ipynb
 ├── results/
-│   ├── training\_history.csv
-│   ├── epoch\_summary.csv
-│   ├── baseline\_vs\_rl.csv
-│   ├── baseline\_vs\_rl\_summary.csv
-│   ├── reward\_by\_epoch.png
-│   ├── parameters\_by\_epoch.png
+│   ├── training_history.csv
+│   ├── epoch_summary.csv
+│   ├── baseline_vs_rl.csv
+│   ├── baseline_vs_rl_summary.csv
+│   ├── reward_by_epoch.png
+│   ├── parameters_by_epoch.png
 │   └── comparison.png
 ├── docs/figures/
-│   ├── system\_architecture.png
-│   ├── actor\_critic\_architecture.png
-│   └── processing\_workflow.png
+│   ├── system_architecture.png
+│   ├── actor_critic_architecture.png
+│   └── processing_workflow.png
 ├── dataset/
 │   └── README.md
 ├── requirements.txt
@@ -60,17 +60,17 @@
 
 ## Запуск в Google Colab
 
-1. Создать на Google Drive каталог `rl\_image\_project`.
+1. Создать на Google Drive каталог `rl_image_project`.
 2. Внутри него создать папки `dataset`, `cache` и `results`.
 3. Поместить изображения формата JPG, JPEG или PNG в `dataset`.
-4. Открыть `notebooks/RL\_SDXL\_PPO.ipynb` в Google Colab.
+4. Открыть `notebooks/RL_SDXL_PPO.ipynb` в Google Colab.
 5. Выбрать среду выполнения с GPU.
 6. Последовательно выполнить ячейки ноутбука.
 
 В финальной ячейке индексы изображений для визуального сравнения задаются переменной:
 
 ```python
-COMPARISON\_INDICES = \[1, 2, 4]
+COMPARISON_INDICES = \[1, 2, 4]
 ```
 
 ## Требования
